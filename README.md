@@ -20,8 +20,6 @@
 🌱 I’m currently learning Next.js, React.js
 <br>
 👯 I’m looking to collaborate on [PEACHY](https://peachygang.app)
-<br>
-📫 How to reach me peachydeveloper@gmail.com<br>
 
 **🌐 Socials**
 
@@ -54,33 +52,11 @@
 
 <p><img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Frontend" /></p>
 
-<!-- ## 📊 GitHub stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=yuuslokrobjakkroval&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&title_color=10b981&icon_color=10b981&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuuslokrobjakkroval&layout=compact&langs_count=8&theme=transparent&title_color=10b981&hide_border=true" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=yuuslokrobjakkroval&theme=transparent&ring=10B981&fire=10B981&currStreakLabel=10B981&hide_border=true" alt="GitHub streak" />
-
-</div> -->
-
 # 🚀 My Contributions
 
 <div align="center">
 
 ![Space shooter game playing on my contribution graph](game.gif)
-
-</div>
-
-<div align="center">
-
-<a href="https://contribution.underscoregang.xyz/yuuslokrobjakkroval">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://contribution.underscoregang.xyz/api/skyline?username=yuuslokrobjakkroval&theme=dark">
-    <img alt="yuuslokrobjakkroval's contribution skyline" src="https://contribution.underscoregang.xyz/api/skyline?username=yuuslokrobjakkroval&theme=light">
-  </picture>
-</a>
 
 </div>
 
